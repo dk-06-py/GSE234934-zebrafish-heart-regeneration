@@ -1,0 +1,6 @@
+*.rds
+*.rds
+.RData
+.Rhistory
+.RDataTmp
+data/GSE234934_fish_strains_project2_raw_counts.tsv/

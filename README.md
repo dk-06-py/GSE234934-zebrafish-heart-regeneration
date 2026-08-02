@@ -1,0 +1,5 @@
+Project Overview
+
+This is a full RNA-seq-to-ML pipeline built independently using tutorials and guides, on a public GEO dataset, developed to build applicable skills and a self-taught understanding of RNA-seq and ML workflows. The project uses a public GEO dataset on zebrafish heart regeneration (GSE234934). The pipeline covers DESeq2 differential expression, visualisation, enrichment analysis, and machine learning, with the complete process documented on GitHub.
+
+GSE234934 includes 61 samples across 3 clean experimental groups with sufficient replicates per group for every technique to be statistically meaningful. Notably, results across the pipeline consistently cross-validate one another: genes driving PC1 in the PCA also appear as top hits in the DESeq2 volcano plots, strain-based sub-clustering in hierarchical clustering directly demonstrates why controlling for strain in the DESeq2 design formula was necessary, and enrichment analysis results align with the biological patterns already suggested by PCA and heatmap clustering between the 1Dpci and 7Dpci timepoints.
